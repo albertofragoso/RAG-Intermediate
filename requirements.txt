@@ -1,0 +1,14 @@
+langchain
+langchain-classic
+langchain-openai
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+chromadb
+fastapi
+uvicorn[standard]
+pypdf
+python-dotenv
+rank-bm25
+scikit-learn
