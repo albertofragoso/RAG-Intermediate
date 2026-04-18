@@ -1,0 +1,62 @@
+[
+  {
+    "query": "¿Cuánto cuesta el latte de mazapán?",
+    "relevant_docs": ["menu_cafe_aurora.txt"],
+    "expected_answer_keywords": ["72", "mazapán", "espresso"]
+  },
+  {
+    "query": "¿Quién fundó Café Aurora?",
+    "relevant_docs": ["historia_cafe_aurora.txt"],
+    "expected_answer_keywords": ["Mariana", "Rodrigo", "Espinoza"]
+  },
+  {
+    "query": "¿Cuántos días de vacaciones tengo el primer año?",
+    "relevant_docs": ["politicas_empleados.txt"],
+    "expected_answer_keywords": ["12", "vacaciones"]
+  },
+  {
+    "query": "¿A qué hora empieza el turno matutino?",
+    "relevant_docs": ["politicas_empleados.txt"],
+    "expected_answer_keywords": ["6:30", "turno", "matutino"]
+  },
+  {
+    "query": "¿Cuál es la bebida más cara del menú?",
+    "relevant_docs": ["menu_cafe_aurora.txt"],
+    "expected_answer_keywords": ["matcha", "78"]
+  },
+  {
+    "query": "¿Dónde está la sucursal de Coyoacán?",
+    "relevant_docs": ["historia_cafe_aurora.txt"],
+    "expected_answer_keywords": ["Francisco Sosa", "215"]
+  },
+  {
+    "query": "¿Cuánto cuesta el envío a domicilio?",
+    "relevant_docs": ["proceso_pedidos.txt"],
+    "expected_answer_keywords": ["25", "envío"]
+  },
+  {
+    "query": "¿Qué métodos de pago acepta Café Aurora?",
+    "relevant_docs": ["proceso_pedidos.txt"],
+    "expected_answer_keywords": ["tarjeta", "SPEI"]
+  },
+  {
+    "query": "¿Cuál es el beneficio de la bebida gratis?",
+    "relevant_docs": ["politicas_empleados.txt"],
+    "expected_answer_keywords": ["bebida", "gratis", "turno"]
+  },
+  {
+    "query": "¿Con qué anticipación debo pedir vacaciones?",
+    "relevant_docs": ["politicas_empleados.txt"],
+    "expected_answer_keywords": ["15", "anticipación"]
+  },
+  {
+    "query": "¿Qué promoción hay los lunes en Café Aurora?",
+    "relevant_docs": ["promociones_marzo_2026.pdf"],
+    "expected_answer_keywords": ["cortado", "20%", "descuento"]
+  },
+  {
+    "query": "¿Cuánto cuesta el matcha en la promoción de miércoles?",
+    "relevant_docs": ["promociones_marzo_2026.pdf"],
+    "expected_answer_keywords": ["65", "matcha"]
+  }
+]
